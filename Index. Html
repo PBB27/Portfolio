@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Phaibe Denise S. Bayudan's own Portfolio</title>
+ <link rel="stylesheet" href="style.css">
+</head>
+
+<style>
+  nothing...
+</style>
+  
+<body>
+
+<header>
+  <div class="nav-inner">
+    <a href="#home" class="logo">❏<span>Phaibe Denise S. Bayudan</span></a>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <button class="toggle" onclick="toggleMode()" id="modeBtn">☾</button>
+      <a href="#contact" class="btn">Contact</a>
+      <button class="toggle" onclick="toggleMusic()" id="musicBtn"> ♫ </button>
+    </nav>
+  </div>
+</header>
+
+
+<div class="hero" id="home">
+  <div class="hero-text">
+    <span class="tag">★ Welcome to my portfolio</span>
+    <h1>Greetings! I'm <span>Phaibe Denise</span></h1>
+    <h3>A Grade 9 — Azure Student</h3>
+    <p>I website created as my personal portfolio for a project. Hope you enjoy it! ☕</p>
+    <div class="hero-buttons">
+      <button class="btn" onclick="document.getElementById('projects').scrollIntoView()">View My Work ↓</button>
+      <button class="btn-outline" onclick="document.getElementById('contact').scrollIntoView()">Get in Touch</button>
+    </div>
+  </div>
+  <div class="hero-img-wrap">
+    <img class="hero-img" src="https://scontent.fbqa1-1.fna.fbcdn.net/v/t39.30808-6/932046600_1726474609122944_3162763111140761514_n.jpg?stp=dst-jpg_tt6&cstp=mx720x1067&ctp=p526x296&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeGygK08jln8JbtmSdSEV08jHH5Z6fkEiL8cflnp-QSIv1szZooF_vR1hxvV9kD5ttyG_K8omNgrq8bAVZR5lBFy&_nc_ohc=CeMxVPXDcB8Q7kNvwGpcq6C&_nc_oc=Adowcd3wiqxVNxKP4Ubd6aYIxi81laSs6PIMy4PJUhgk1fbbE0rL1eqmqSxjaLhPaVo&_nc_zt=23&_nc_ht=scontent.fbqa1-1.fna&_nc_gid=OoXvFtNyxcIO64X30A4LXw&_nc_ss=783a8&oh=00_AQVY03fQF2jNCuB0NFit1q9w7sjGjCSewgO2MQv8uP--2Q&oe=6B0F138C" alt="My Photo">
+  </div>
+ </div>
+
+
+  
+<section id="about">
+  <div class="section-header">
+    <p class="tagline">GET TO KNOW ME</p>
+    <h2>About <span>ME</span></h2>
+  </div>
+  <div class="about">
+    <div class="about-img-wrap">
+      <img src="https://scontent.fbqa1-1.fna.fbcdn.net/v/t39.30808-6/927826854_1726484695788602_2775733409410858248_n.jpg?stp=dst-jpg_tt6&cstp=mx720x1157&ctp=p526x296&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeHH0Cy5QapAITlXTliOzfQ7QW3CdkUYaTxBbcJ2RRhpPOFsWo_6EpURod6v0yiTPIUsr5HVgTDAkUbQ_-wZFtgj&_nc_ohc=Z8n6bLbG3NUQ7kNvwFrkY_G&_nc_oc=Adobz8pkL8s1OaoAi8sCr9AqcnN_d6Go_ruFDQWgwTjAHMLTZFkXUF6tVPss4ZY0hnE&_nc_zt=23&_nc_ht=scontent.fbqa1-1.fna&_nc_gid=ftu8rutslofsDNpvNyIRHQ&_nc_ss=783a8&oh=00_AQUH_-m6ohRAoMv1t_LcolPMjePn8MooMKoW52bTqOv9kA&oe=6B0EFF9F" alt="About Photo">
+    </div>
+    <div class="about-content">
+      <h3>Hello! I am <span>Phaibe Denise </span></h3>
+      <p>I am a student from Vicente R. Bumanlag Sr. High School. Currently 15 years old and my birthday is in November 27. I come from the Phillipines in Sto. Tomas, Aliaga Nueva Ecija, Lapu-lapu st. </p>
+      <p>Am a bit shy, but unless your close to me then am not, am good at english but not so muc in tagalog, and one day in the future id like to be an Architect.</p>
+      <div class="chips">
+        <div class="chip">❏ Writer</div>
+        <div class="chip">❏ Artist</div>
+        <div class="chip">❏ Gamer</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="section-header">
+    <p class="tagline">Whats my taste?</p>
+    <h2>Personal <span> Favorites</span></h2>
+  </div>
+  <div class="about">
+    <div id="youtubePlayer" style="padding:10px; background:#C8B6C6; border-radius:50px; margin-left:354px; border-bottom: 6px solid 
+      #C8B6C6;"></div>
+    <p style="border-bottom: 6px solid 
+      #C8B6C6; margin-left:320px; border-radius:50px;">▂ ▃ ▄ ▅ ▆ ▇ █ █ ▇ ▆ ▅ ▄ ▃ ▂</p>
+    <p> My favorite current song is called "I Think Were Alone Now" by the singer Tiffanny. From the show Umbrella Academy, i had felt that this song was going to be my favorite one or another, and here i am. <br> I personally am not a fan of neon colors, but in some cases i do, mostly I like dead colors or light, pastel, or soft ones. I love to wear oversized clothes but i only have a few of those, i like a cold morning everyday but not the waking up part.</p>
+      </div>
+
+</section>
+
+
+
+  
+<section id="skills" class="skills-section">
+  <div class="section-header">
+    <p class="tagline">WHAT I CAN DO</p>
+    <h2>My <span>Skills & Hobbies</span></h2>
+    <p class="sub">Things fueled by passion and joy</p>
+  </div>
+  <div class="skills-row">
+    <div class="skill-item"><span>⦿</span><h4>Drawing</h4><p>A way to express emotions visually.</p></div>
+    <div class="skill-item"><span>⦿</span><h4>Writing</h4><p>Create your own reality and let others see.</p></div>
+    <div class="skill-item"><span>⦿</span><h4>MGaming</h4><p>A way to escape reality.</p></div>
+    <div class="skill-item"><span>⦿</span><h4>Reading</h4><p>Experience lives from different worlds</p></div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="section-header">
+    <p class="tagline">MY WORKS</p>
+    <h2>View my <span>Projects</span></h2>
+    <p class="sub">Created from hardwork</p>
+  </div>
+  
+  <div class="grid">
+    
+    <div class="card proj">
+      <div class="card-img-wrap">
+        <img src="https://scontent.fbqa1-1.fna.fbcdn.net/v/t39.30808-6/924772500_1726638029106602_9219038246759231893_n.jpg?stp=dst-jpg_tt6&cstp=mx1600x900&ctp=s960x960&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeFoqBrsRHLSPVZGQRRODDAbFQe4EeegB6wVB7gR56AHrPgrWZNSYO6gSXWEOhrio5Pip9wfvnCgIAy7Op1Ysr42&_nc_ohc=ONfvVyICV3sQ7kNvwG_I5H1&_nc_oc=AdqPmDafb4NvyUbClEdk2ML2aMyzQR1938Z9hSxEzDd0YIlOSmpR-Nks8evcNcmcFHc&_nc_zt=23&_nc_ht=scontent.fbqa1-1.fna&_nc_gid=M4SD3eVmk6B0KWV1g3QEDw&_nc_ss=783a8&oh=00_AQUwD8SqdYuuKEZKlMq_lIx2b6-xWgmjPs1X79nplq6Ygg&oe=6B0F3540" alt="Portfolio">
+      </div>
+      <div class="card-body">
+        <h3>My Portfolio</h3>
+        <p>This website — my first personal portfolio project.</p>
+        <span class="tag">HTML • CSS</span><br><br>
+        <button class="btn" onclick="openModal('modal1')">View Details</button>
+      </div>
+    </div>
+
+    <div class="card proj">
+      <div class="card-img-wrap">
+        <img src="https://scontent.fbqa1-1.fna.fbcdn.net/v/t39.30808-6/472559461_1279866283353359_940655732002222362_n.jpg?stp=dst-jpg_tt6&cstp=mx1536x2048&ctp=s590x590&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=f727a1&_nc_eui2=AeHjzT8svhVuOcCnKgdvqkNXGKXT8R9dKggYpdPxH10qCKOB8Mjsn5JLW9RyhhT95Sn5tmjOzLZsxI3WhX6QDKcr&_nc_ohc=ww4iSPMiMlQQ7kNvwGK28aT&_nc_oc=AdriKMVaOKcloPPZhUacJTLKDWTQlnljWiHI-TNO3TDKaFC65vXjaJE84mCOqCWbF6Y&_nc_zt=23&_nc_ht=scontent.fbqa1-1.fna&_nc_gid=3uJTF93p3PuzbQOvr2zd9g&_nc_ss=783a8&oh=00_AQUAM_gFvEfUzWWBYimjA0R06kUJRFE1saHEOa_3i-GKsA&oe=6B0F2AFF" alt="Achievements">
+      </div>
+      <div class="card-body">
+        <h3>School Achievements</h3>
+        <p>My awards and academic milestones.</p>
+        <span class="tag">Awards • Honors</span><br><br>
+        <button class="btn" onclick="openModal('modal2')">View Details</button>
+      </div>
+    </div>
+
+    <div class="card proj">
+      <div class="card-img-wrap">
+        <img src="https://scontent.fbqa1-1.fna.fbcdn.net/v/t39.30808-6/926530847_1726406085796463_8988372158030800048_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1726&ctp=s600x600&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeH6SPTzCZUCBaCTajHQHtKf42YJEUFr1i7jZgkRQWvWLhOVgqs2DnzdHUHeO1JRCCVw1e9AGyXx7h4AmGB2Eu8G&_nc_ohc=WFYi_4onQasQ7kNvwH4tPc0&_nc_oc=AdqQJ_2qkrBM378_zdDJW0YDYFMozQlTDcqEKUBpLba6MF0ImT92Pzf5laKnpFiaEpg&_nc_zt=23&_nc_ht=scontent.fbqa1-1.fna&_nc_gid=pQlun7GFSdTd2UMe4PfqEA&_nc_ss=783a8&oh=00_AQVs42ATC11lnmeCMdG-_ZdOy5kU2geTKzA8OANAocKsqw&oe=6B0F0BC2" alt="School Works">
+      </div>
+      <div class="card-body">
+        <h3>Personal Works</h3>
+        <p>My very own personal creations.</p>
+        <span class="tag">Art • Writing</span><br><br>
+          <button class="btn" onclick="openModal('modal3')">View Details</button>
+      </div>
+
+      
+      
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="section-header">
+    <p class="tagline">REAL AND ETHEREAL</p>
+    <h2>My Own Personal<span>Archive</span></h2>
+    <p class="sub">Irreplacable Memories</p>
+  </div>
+  
+  <div class="photo-grid preview">
+    <img src="https://scontent.fbqa1-1.fna.fbcdn.net/v/t39.30808-6/927399703_1726680725768999_2007435528563777743_n.jpg?stp=dst-jpg_tt6&cstp=mx720x616&ctp=s590x590&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeFKOEA-g1VMZZUJMkL6-w0_5uY59O1iE5Xm5jn07WITlco13zcH6FwhbY5V-v0Hd2DA7rdsVl9HVMVDPAlObfU2&_nc_ohc=H6di7Ur0c4UQ7kNvwGvFCqK&_nc_oc=AdqTAf-5uLK_ww0VHLpjIHPpxf1o0f8ZpMqfbNx-3toEaYzEZuJ_W0rFMC_4409biz0&_nc_zt=23&_nc_ht=scontent.fbqa1-1.fna&_nc_gid=QVAn4y_a5X9aJhwPXb5omw&_nc_ss=783a8&oh=00_AQVUy2iqpKQOiRn-saNPgT_xMc_shmIEpkTIq3katqrFBg&oe=6B0F37DF" alt="Friends">
+    
+    <img src="https://scontent.fbqa1-1.fna.fbcdn.net/v/t39.30808-6/934225606_1726680692435669_6595997500506638103_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1536&ctp=s590x590&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeEvXcYyirKWU-pOamDw5byMjRxNk-kyluuNHE2T6TKW62xK2hX5pQ-ZRS-c56jT97v86qguCBUqsuAkMun9RgRl&_nc_ohc=sJ34J3JfLhcQ7kNvwH8gPop&_nc_oc=AdpOgNzlqMEwweLzHjqTzmd1K2mnl95t7l3A1uxjQxwyrMvKGOAZDjLYdBpXNmfSvUk&_nc_zt=23&_nc_ht=scontent.fbqa1-1.fna&_nc_gid=QVAn4y_a5X9aJhwPXb5omw&_nc_ss=783a8&oh=00_AQXLqLpkg1HIRyj_v28HQaXyBZsE-oKo_L7l2xVbaiW0Hg&oe=6B0F39C3" alt="Family">
+  </div>
+  
+  <div class="view-all-btn">
+    <button class="btn" onclick="openModal('galleryModal')">❏ View All Photos</button>
+  </div>
+</section>
+
+<section id="contact" style="text-align:center">
+  <div class="section-header">
+    <p class="tagline">CREATE A CONNECTION!</p>
+    <h2>Contact <span>Me</span></h2>
+    <p class="sub">A bond takes time to form.</p>
+  </div>
+  <a href="https://www.facebook.com/phaibedenise.bayudan.1" target="_blank" class="btn" style="display:inline-block;text-decoration:none;margin:5px;">Facebook</a>
+  <p style="margin-top:16px;color:var(--muted)">⊳ Vicente R. Bumanlag Sr. High School &nbsp;┊&nbsp; ⊳ Philippines</p>
+  <p style="margin-top:8px;color:var(--muted)">⊳ Phone: +63 946-341-3906</p>
+</section>
+
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-col">
+      <h4>✭ My Portfolio</h4>
+      <p>A website to know about Phaibe more.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="footer-col">
+      <h4>Connect</h4>
+      <a href="https://www.facebook.com/phaibedenise.bayudan.1" target="_blank"> 》
+          Facebook</a>
+      <p>》 +63 946-341-3906</p>
+    </div>
+  </div>
+  <p style="text-align:center;margin-top:32px;color:var(--muted);font-size:14px">Thank You For Visiting!</p>
+</footer>
+
+<!-- MODALS -->
+<div id="modal1" class="modal">
+  <div class="modal-content">
+    <button class="modal-close" onclick="closeModal('modal1')">×</button>
+    <h3 style="color:#9A789D;margin-bottom:20px;text-align:center;">□ My Portfolio Website</h3>
+    <p style="color:var(--muted);line-height:1.8;">This website i had created is for a project, i had used HTML and CSS and i unfortunately couldnt use JAVASCRIPT fort this project. I had managed to get it easily done by researching and of course asking AI for help here and there, though i still added my own ideas, content, pictures, colors,and codes etc.</p>
+    <p style="color:var(--muted);line-height:1.8;margin-top:10px;"><strong>Created using:</strong> Code pen, with the codes HTML and CSS.</p>
+    <p style="color:var(--muted);line-height:1.8;"><strong>Date started and ended:</strong>November 8, 2026 - November 27, 2026</p>
+  </div>
+</div>
+
+<div id="modal2" class="modal">
+  <div class="modal-content">
+    <button class="modal-close" onclick="closeModal('modal2')">×</button>
+    <h3 style="color:#9A789D;margin-bottom:20px;text-align:center;">□ My Achievements</h3>
+    
+    <div style="margin-bottom:15px;padding-bottom:12px;border-bottom:1px solid var(--border);">
+      <h4 style="color:var(--btn);">□ With Honor</h4>
+      <p style="color:var(--muted);font-size:14px;">A consistent academic excellence since from the start.</p>
+    </div>
+    
+    <div style="margin-bottom:15px;padding-bottom:12px;border-bottom:1px solid var(--border);">
+      <h4 style="color:var(--btn);">□ 1st Place Mosaic</h4>
+      <p style="color:var(--muted);font-size:14px;">Earned the top place on School Year 2025-2026.</p>
+    </div>
+    
+    <div style="margin-bottom:15px;">
+      <h4 style="color:var(--btn);">□ 1st Place Slogan</h4>
+      <p style="color:var(--muted);font-size:14px;">Earned the top spot on Slogan making contest at Science in School Year 2025-2026.</p>
+    </div>
+  </div>
+</div> 
+
+  
+<div id="modal3" class="modal">
+  <div class="modal-content">
+    <button class="modal-close" onclick="closeModal('modal3')">×</button>
+    <h3 style="color:#9A789D;margin-bottom:20px;text-align:center;">□ Personal Works</h3>
+    
+    <div style="margin-bottom:15px;padding-bottom:12px;border-bottom:1px solid var(--border);">
+      <h4 style="color:var(--btn);">□ The Artist and the Muse</h4>
+      <p style="color:var(--muted);font-size:14px;">A high school romance story with realistic fiction am still currently writing.</p>
+    </div>
+    
+    <div style="margin-bottom:15px;padding-bottom:12px;border-bottom:1px solid var(--border);">
+      <h4 style="color:var(--btn);">□ In my homes everlasting real embrace.</h4>
+      <p style="color:var(--muted);font-size:14px;">An adventurous fictional story thats a little bit based based off my life, but not all it. <br> The story is still on draft.</p>
+    </div>
+    
+    <div style="margin-bottom:15px;padding-bottom:12px;border-bottom:1px solid var(--border);">
+      <h4 style="color:var(--btn);">□ Omniscient Readers Archive</h4>
+      <p style="color:var(--muted);font-size:14px;">A large artwork am also still working on because of how large it is, referenced by the novel Omniscient Readers Viewpoint.</p>
+    </div>
+    
+    <div>
+      <h4 style="color:var(--btn);">□ 2nd Gift</h4>
+      <p style="color:var(--muted);font-size:14px;">A heart warming edit or video of me nad my best friend Ayeesha am making for her birthday in December 25.</p>
+    </div>
+  </div>
+</div>
+
+<div id="galleryModal" class="modal">
+  <div class="modal-content">
+    <button class="modal-close" onclick="closeModal('galleryModal')">×</button>
+    <h3 style="color:#9A789D;margin-bottom:20px;text-align:center;">□ My Photo Gallery</h3>
+    
+    <div class="photo-grid">
+      <img src="https://scontent.fbqa1-1.fna.fbcdn.net/v/t39.30808-6/933307754_1726485969121808_1263209501836181864_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x2048&ctp=p526x296&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeHFelH6For1fsnHz-UXrY-v5kFegEbRf8TmQV6ARtF_xNCOzIlm3QmuxMnFneyoVaKBVE162aHyiDfA0H7LUE9A&_nc_ohc=Gvsm162VKSQQ7kNvwFOgrh7&_nc_oc=Adr9T9V-olv5HmjiJGL1PckqsDw2K7FArS3SN0U0NT39NbHct_apQwoMYmrEtrXze9A&_nc_zt=23&_nc_ht=scontent.fbqa1-1.fna&_nc_gid=fLGRLGRiblU1CSEjE0BmVA&_nc_ss=783a8&oh=00_AQWmNOzeYiX2uuNMrSXAZT5SBkieQAqTC8seXZ1HryWIfg&oe=6B0F0BA9" alt="Memory 1">
+      
+      <img src="https://scontent.fbqa1-1.fna.fbcdn.net/v/t39.30808-6/933472143_1726486512455087_1755542877293656182_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1536&ctp=s720x720&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeHim12paSGZAkAFaSe7CiQhZdA8SZRjDo1l0DxJlGMOjbD7rrSzF9k7noXbSVUB8Un081dtsaONFjfvrQX9TMcx&_nc_ohc=U8P3hoGs130Q7kNvwGYLSDB&_nc_oc=AdpkqivgKSTRot3gzjx153b283UnNKCiuYMaCCVb8Ya0-he5bVQFlaZ8eGUUBHVBzFw&_nc_zt=23&_nc_ht=scontent.fbqa1-1.fna&_nc_gid=meYQnicIl-LlWJwtqQxQjg&_nc_ss=783a8&oh=00_AQX4F_kV0AZ1SPBfGJWmx0VB_GtUoGXs21kqKxmwAiN0AA&oe=6B0EF9A9" alt="Memory 2">
+      
+      <img src="https://scontent.fbqa1-1.fna.fbcdn.net/v/t39.30808-6/925927861_1726660445771027_5676197142511484572_n.jpg?stp=dst-jpg_tt6&cstp=mx1536x2048&ctp=p526x296&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeFb2qzE4B1j8pBPac-281cLF_ii3MLimW4X-KLcwuKZbsN3lSbuZg4vZs6krIv_pfpo-4efloskzywe6efPkZrQ&_nc_ohc=YkmlHurJqUoQ7kNvwHL5_ST&_nc_oc=AdpJZE_TcbbdKo5UV_SUS-GFHEt1vVNG7_6_Q4_7wRPmmkK_NIteBsvp2CXLHco5rgY&_nc_zt=23&_nc_ht=scontent.fbqa1-1.fna&_nc_gid=6qVq8Zyt6STrVZchIZa3uA&_nc_ss=783a8&oh=00_AQVcbIcM-bff8TqKyjACg4fjFXGX6vWlCJVwA03wbkr5PQ&oe=6B0F3747" alt="Memory 3">
+      
+      <img src="https://scontent.fbqa1-1.fna.fbcdn.net/v/t39.30808-6/932046683_1726661229104282_14810204344108110_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1536&ctp=s720x720&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeG3IRJdwpjU_DTByltNFRFpZj9nIJ0YOLFmP2cgnRg4sbIJpt7SzU0L1Gp83t7S1QRZEklNzLSaRKfCFdkQMc9O&_nc_ohc=QvGOpP1JHQYQ7kNvwGx7j-W&_nc_oc=AdrHnyTAPW53ItOSWQLjgoE7FxbvdqD0FWYwihyBNvab4_F2_zJSR2pR9syQRA6ZHqI&_nc_zt=23&_nc_ht=scontent.fbqa1-1.fna&_nc_gid=P3_5wNq3yRKdBxVqAzyZqg&_nc_ss=783a8&oh=00_AQWI1GxCbFnM6nar0dpKCxfsoqTUGcgcRBGX4rOYAlF5Mw&oe=6B0F2AA3" alt="Memory 4">
+      
+      <img src="https://scontent.fbqa1-1.fna.fbcdn.net/v/t39.30808-6/933068569_1726661672437571_8213132286606372482_n.jpg?stp=dst-jpg_tt6&cstp=mx1280x720&ctp=s960x960&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeEwQ5CPd5IYjt30KJ2KEhuLvGfqtbKJSH-8Z-q1solIf25BcjmBn7Aylh2sk9Vvs1wp69neAUm5RLMpZJTft1O6&_nc_ohc=4oTpxvp-05MQ7kNvwFt8d-B&_nc_oc=AdociFmfdQU3B3DEFhu_xPcvyYrneQ0fi3G2u9smMqxdqtoJGsHQyG6JR749pwfWUmM&_nc_zt=23&_nc_ht=scontent.fbqa1-1.fna&_nc_gid=BvMeZ2NW6PYUrjOP9AZfhg&_nc_ss=783a8&oh=00_AQX-tw8G1HCCe3Y582w1xgmBN05IEHp9CJaLBvv9lwJ3-w&oe=6B0F2480" alt="Memory 5">
+      
+      <img src="https://scontent.fbqa1-1.fna.fbcdn.net/v/t39.30808-6/929976739_1726661985770873_6554501653797709873_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1536&ctp=s720x720&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeFUoN_ed2x6y98hQNlR3ML7jY0EqKe8pQWNjQSop7ylBUi6VubAc0ofkirnGBt_K8vy-rN99Iqxf5EOSr3buvVi&_nc_ohc=jHN2R1ZpiPAQ7kNvwGZ1OE6&_nc_oc=AdpyjeymHHFzbEcUBlXyjHhVmP9Ilr5E4WuCCf2WN2uxpMu4Pl0Qusl9rLUhf7TF1So&_nc_zt=23&_nc_ht=scontent.fbqa1-1.fna&_nc_gid=A8kynM9NjMAzQ6aEmDW4yw&_nc_ss=783a8&oh=00_AQWV8il1-aZLFfqmqRsR1hyg4hV97JNe55ZwRppC95UyqQ&oe=6B0F2FBC" alt="Memory 6">
+    </div>
+    <p style="text-align:center;margin-top:16px;color:var(--muted);font-size:13px;">The story continues.</p>
+  </div>
+</div>
+
+
+<script>
+function openModal(modalId){
+  document.getElementById(modalId).style.display = 'flex';
+  document.body.style.overflow = 'hidden';
+}
+function closeModal(modalId){
+  document.getElementById(modalId).style.display = 'none';
+  document.body.style.overflow = 'auto';
+}
+
+window.onclick = function(event) {
+  if (event.target.classList.contains('modal')) {
+    event.target.style.display = 'none';
+    document.body.style.overflow = 'auto';
+  }
+}
+
+function toggleMode(){
+  document.body.classList.toggle('dark');
+  const isDark = document.body.classList.contains('dark');
+  document.getElementById('modeBtn').textContent = isDark ? '☀' : '☾';
+  localStorage.setItem('mode', isDark ? 'dark' : 'light');
+}
+if(localStorage.getItem('mode') === 'dark'){
+  document.body.classList.add('dark');
+  document.getElementById('modeBtn').textContent = '☀';
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+  function toggleMode(){
+  document.body.classList.toggle('dark');
+
+  const isDark = document.body.classList.contains('dark');
+
+  document.getElementById('modeBtn').textContent = isDark ? '☀' : '☾';
+
+  localStorage.setItem('mode', isDark ? 'dark' : 'light');
+}
+
+
+  
+  
+function openModal(modalId){
+  document.getElementById(modalId).style.display = 'flex';
+  document.body.style.overflow = 'hidden';
+}
+
+function closeModal(modalId){
+  document.getElementById(modalId).style.display = 'none';
+  document.body.style.overflow = 'auto';
+}
+
+window.onclick = function(event) {
+  if (event.target.classList.contains('modal')) {
+    event.target.style.display = 'none';
+    document.body.style.overflow = 'auto';
+  }
+}
+
+// DARK MODE
+function toggleMode(){
+  document.body.classList.toggle('dark');
+  const isDark = document.body.classList.contains('dark');
+  document.getElementById('modeBtn').textContent = isDark ? '☀' : '☾';
+  localStorage.setItem('mode', isDark ? 'dark' : 'light');
+}
+
+if(localStorage.getItem('mode') === 'dark'){
+  document.body.classList.add('dark');
+  document.getElementById('modeBtn').textContent = '☀';
+}
+
+// MUSIC PLAYER
+let player;
+let isPlaying = false;
+
+// YOUR YOUTUBE ID GOES HERE
+const musicID = 'KUftWANTzQk';
+
+function onYouTubeIframeAPIReady() {
+  player = new YT.Player('youtubePlayer', {
+    width: '200',
+    height: '200',
+    videoId: musicID,
+
+    playerVars: {
+      loop: 1,
+      playlist: musicID
+    },
+
+    events: {
+      onStateChange: onPlayerStateChange
+    }
+  });
+}
+
+function toggleMusic() {
+  if (!player) return;
+
+  if (isPlaying) {
+    player.pauseVideo();
+  } else {
+    player.playVideo();
+  }
+}
+
+function onPlayerStateChange(event) {
+  const btn = document.getElementById('musicBtn');
+
+  if (event.data === YT.PlayerState.PLAYING) {
+    isPlaying = true;
+    btn.textContent = 'II ';
+  }
+
+  if (event.data === YT.PlayerState.PAUSED ||
+      event.data === YT.PlayerState.ENDED) {
+    isPlaying = false;
+    btn.textContent = '► ';
+  }
+}
+
+// LOAD YOUTUBE API
+const tag = document.createElement('script');
+tag.src = "https://www.youtube.com/iframe_api";
+document.body.appendChild(tag);
+  
+</script>
+  
+
+
+
+
+  
+</body>
+</html>
